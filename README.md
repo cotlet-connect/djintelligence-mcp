@@ -115,6 +115,86 @@ python3 djintelligence_agent.py tools     # list Cotlet.dev tools
 python3 djintelligence_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in DJ Intelligence
+
+These are real jobs DJ Intelligence users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in DJ Intelligence account.
+
+### Inquiries and quotes
+
+#### Can AI list everyone who checked a date in DJ Intelligence and draft a reply for each open inquiry?
+
+Yes. DJ Intelligence collects them in Prospect Management and Received Web Forms. With Cotlet, ChatGPT or Claude reads those in your signed-in account, lists who checked a date in the last 14 days with the date asked, the event type and whether you answered, and drafts a reply for each open one. Nothing is sent until you say yes.
+
+Ask your agent: "List who checked a date in DJ Intelligence in the last 14 days, with date asked, event type and whether I answered, and draft a reply for each open one."
+
+As an API endpoint: Yes. Save the open inquiry list as an endpoint in Cotlet and call it every morning from n8n, Make, Zapier or a script.
+
+#### Can AI find instant quotes that did not book in DJ Intelligence and draft a follow-up?
+
+Yes. DJ Intelligence has an Instant Quote feature. With Cotlet, ChatGPT or Claude reads the quotes of the last 30 days in your signed-in account, lists those that did not turn into an event with the date, package and total, and drafts a follow-up for the top ten. Nothing is sent until you say yes.
+
+Ask your agent: "List DJ Intelligence instant quotes from the last 30 days that did not turn into an event, with date, package and total, and draft a follow-up for the top ten."
+
+As an API endpoint: Yes. Save the quiet quote list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude send DJ Intelligence reminders to my couples?
+
+Partly. DJ Intelligence has Automated Emails and Texts of its own. With Cotlet, your agent prepares a reminder in your signed-in account and shows it to you. A message to a couple waits for your approval, and payments stay blocked. Nothing is sent until you say yes.
+
+Ask your agent: "Draft a reminder in DJ Intelligence for this couple about their open planning form and show it to me. Do not send it."
+
+### Planning forms and music
+
+#### Can AI list the planning forms my couples have not filled in DJ Intelligence and remind them?
+
+Yes. DJ Intelligence has Planning Forms and an Event Portal for the couple. With Cotlet, ChatGPT or Claude reads your events in your signed-in account, lists those in the next 60 days with a planning form or timeline not completed and who owes what, and drafts a reminder for each couple. Nothing is sent until you say yes.
+
+Ask your agent: "List DJ Intelligence events in the next 60 days where the planning forms or timeline are not completed, who owes what, and draft a reminder for each couple."
+
+As an API endpoint: Yes. Save the open forms list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can AI give me one printable page of must play and do not play songs for Saturday in DJ Intelligence?
+
+Yes. DJ Intelligence lets you view, print or download event forms such as the timeline and request lists. With Cotlet, ChatGPT or Claude reads the music playlist, the timeline moments and the guest requests of Saturday's wedding in your signed-in account and puts them on one printable page. Nothing changes.
+
+Ask your agent: "For Saturday's wedding in DJ Intelligence list the songs marked must play and do not play, the timeline moments and the guest requests in one printable page."
+
+### Contracts and payments
+
+#### Can AI list events in DJ Intelligence with an unsigned contract or an unpaid deposit?
+
+Yes. DJ Intelligence has custom PDFs with e-signatures and a Financial Management section. With Cotlet, ChatGPT or Claude reads them in your signed-in account, lists events with an unsigned contract or an unpaid deposit with the event date and amount, and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List DJ Intelligence events with an unsigned contract or an unpaid deposit, with event date and amount, and draft a reminder for each."
+
+As an API endpoint: Yes. Save the unsigned or unpaid list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can AI show which DJ Intelligence events have a final payment due soon and prepare reminders?
+
+Yes. DJ Intelligence can send automated emails and texts, and its Financial Management shows what is owed. With Cotlet, ChatGPT or Claude lists events in the next 3 weeks with a balance due, the due date and the client, and prepares a payment reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "Show DJ Intelligence events in the next 3 weeks with a balance still due, the due date and the client, and prepare a payment reminder for each."
+
+As an API endpoint: Yes. Save the balance list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Staff and numbers
+
+#### Can AI show who works which event in DJ Intelligence and flag gaps or double bookings?
+
+Yes. DJ Intelligence has Staff Management and a Calendar View. With Cotlet, ChatGPT or Claude reads next month's events in your signed-in account with the staff assigned, the call time and the venue, and flags events with nobody assigned or a person booked twice. Nothing changes.
+
+Ask your agent: "List next month's DJ Intelligence events with staff assigned, call time and venue, and flag events with nobody assigned or a person booked twice."
+
+As an API endpoint: Yes. Save the staff check as an endpoint in Cotlet and call it every Friday from n8n, Make or a script.
+
+#### Can AI give me my revenue and event numbers for the year from DJ Intelligence?
+
+Yes. DJ Intelligence has Event Statistics and Financial Management. With Cotlet, ChatGPT or Claude reads them in your signed-in account and gives you events and revenue by month and by event type for this year next to last year, and the most popular dates. Nothing changes.
+
+Ask your agent: "Give me DJ Intelligence events and revenue by month and by event type for this year compared with last year, and the most popular dates."
+
+As an API endpoint: Yes. Save the yearly numbers as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
 ## Questions from DJ Intelligence users
 
 **Does DJ Intelligence have an API?**
