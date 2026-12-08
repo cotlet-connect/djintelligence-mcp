@@ -139,7 +139,7 @@ As an API endpoint: Yes. Save the quiet quote list as an endpoint in Cotlet and 
 
 #### Can ChatGPT or Claude send DJ Intelligence reminders to my couples?
 
-Partly. DJ Intelligence has Automated Emails and Texts of its own. With Cotlet, your agent prepares a reminder in your signed-in account and shows it to you. A message to a couple waits for your approval, and payments stay blocked. Nothing is sent until you say yes.
+Yes. DJ Intelligence has Automated Emails and Texts of its own. With Cotlet, your agent sends a reminder to a couple from your signed-in account, and a cloud automation can do it daily for open planning forms. Payments stay blocked. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Draft a reminder in DJ Intelligence for this couple about their open planning form and show it to me. Do not send it."
 
